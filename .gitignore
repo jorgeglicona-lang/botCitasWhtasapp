@@ -1,0 +1,32 @@
+HELP.md
+
+### VS Code ###
+.vscode/
+
+# =========================
+# 🐍 PYTHON (Bot)
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.env
+
+# =========================
+# ☕ JAVA / SPRING BOOT
+# =========================
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.class
+*.log
+
+# =========================
+# 💻 IDEs y SO (IntelliJ)
+# =========================
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
